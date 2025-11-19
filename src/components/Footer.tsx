@@ -40,7 +40,7 @@ export default function Footer() {
         <div>
           <h3 className="text-lg font-semibold text-white mb-3">Contact Us</h3>
           <ul className="space-y-1 text-sm text-gray-400">
-            <li>Email: support@subhyatra.com</li>
+            <li>Email: support@urbanservespace.com</li>
             <li>Phone: +91 98765 43210</li>
             <li>Location: Assam, India</li>
           </ul>

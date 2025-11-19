@@ -1,3 +1,4 @@
+import ScrollToTop from "@/components/ScrollToTop";
 import { Star } from "lucide-react";
 
 export default function HomeCleaning() {
@@ -56,6 +57,8 @@ export default function HomeCleaning() {
 
   return (
     <div>
+      <ScrollToTop />
+
       <div className="w-full h-20 bg-amber-300 text-3xl font-bold text-gray-800 mb-6 py-6 text-center shadow-sm">
         Home Cleaning Services
       </div>

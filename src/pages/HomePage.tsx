@@ -14,9 +14,9 @@ export default function HomePage() {
       >
         <div className="absolute inset-0 bg-black/40"></div>
 
-        <div className="relative z-10 w-full mt-110">
+        <div className="relative z-10 w-full mt-35 sm:mt-60 md:mt-60 lg:mt-66">
           <div
-            className="flex items-center w-full 
+            className="flex items-center w-full mt-43
               max-w-lg sm:max-w-xl md:max-w-3xl 
               bg-white/90 backdrop-blur-md border border-white/60
               rounded-full shadow-lg px-4 py-3 mx-auto gap-3"
@@ -41,7 +41,7 @@ export default function HomePage() {
       </div>
 
       {/* Services Section */}
-      <div className="w-full max-w-6xl mx-auto px-4 py-10 mt-15">
+      <div className="w-full max-w-6xl mx-auto px-4 py-10 mt-15 ">
         <h2 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-8">
           Our Popular Services
         </h2>
@@ -49,7 +49,7 @@ export default function HomePage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
           <Link
             to="/wall-painting"
-            className="bg-white shadow-lg rounded-xl p-5 hover:shadow-2xl transition-all duration-300 block"
+            className="bg-[#e2e5dd] shadow-lg rounded-xl p-5 hover:shadow-2xl transition-all duration-300 block"
           >
             <img
               src="https://i.pinimg.com/736x/63/ba/8b/63ba8b45cada2398686def9c0e65dfb4.jpg"
@@ -64,7 +64,7 @@ export default function HomePage() {
 
           <Link
             to="/maid-service"
-            className="bg-white shadow-lg rounded-xl p-5 hover:shadow-2xl transition-all duration-300 block"
+            className="bg-[#e2e5dd] shadow-lg rounded-xl p-5 hover:shadow-2xl transition-all duration-300 block"
           >
             <img
               src="https://i.pinimg.com/1200x/d8/5e/21/d85e2128a91c753b2e05dccc7bf893f1.jpg"
@@ -79,7 +79,7 @@ export default function HomePage() {
 
           <Link
             to="/home-cleaning"
-            className="bg-white shadow-lg rounded-xl p-5 hover:shadow-2xl transition-all duration-300 block"
+            className="bg-[#e2e5dd] shadow-lg rounded-xl p-5 hover:shadow-2xl transition-all duration-300 block"
           >
             <img
               src="https://i.pinimg.com/1200x/77/e5/7e/77e57e5a09caf5d188cfbf02502154c6.jpg"

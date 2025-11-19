@@ -9,6 +9,7 @@ import Footer from "./Footer";
 function RootLayout() {
   return (
     <main className="bg-white min-h-screen">
+      
       <TopContactBar />
       <Navbar />
       <section>

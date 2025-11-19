@@ -10,6 +10,8 @@ import MaidService from "./pages/MaidService";
 
 import HomeCleaning from "./pages/HomeCleaning";
 
+import NotFound from "./components/NotFound";
+
 function App() {
   const router = createBrowserRouter([
     {
@@ -31,6 +33,10 @@ function App() {
         {
           path: "home-cleaning",
           element: <HomeCleaning />,
+        },
+        {
+          path: "*",
+          element: <NotFound />,
         },
       ],
     },

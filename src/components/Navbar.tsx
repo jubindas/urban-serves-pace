@@ -5,9 +5,8 @@ import { Link } from "react-router-dom";
 import logo from "../assets/logo.png";
 
 export default function Navbar() {
-
   const [open, setOpen] = useState(false);
-  
+
   const [isSticky, setIsSticky] = useState(false);
 
   useEffect(() => {
@@ -25,7 +24,7 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`
+      className={`font-nav
         w-full z-50 transition-all duration-300 border-b-2
         ${
           isSticky
@@ -49,27 +48,29 @@ export default function Navbar() {
 
         <div className="hidden md:flex items-center gap-8 text-gray-900 font-medium">
           <Link to="/" className="hover:text-yellow-600 transition">
-            Home
+            HOME
           </Link>
           <Link to="/about" className="hover:text-yellow-600 transition">
-            About Us
+            ABOUT US
           </Link>
-          <Link to="/services" className="hover:text-yellow-600 transition">
-            Services
+          <Link
+            to="service-section"
+            className="hover:text-yellow-600 transition"
+          >
+            SERVICES
           </Link>
           <Link to="/blog" className="hover:text-yellow-600 transition">
-            Blog
+            BLOG
           </Link>
 
           <Link
             to="/login"
             className="bg-green-400 text-gray-900 font-semibold px-4 py-2 ml-6 rounded-full hover:bg-green-500 transition"
           >
-            Login
+            LOGIN
           </Link>
         </div>
 
-        {/* Mobile Menu Button */}
         <button
           onClick={() => setOpen(!open)}
           className="md:hidden text-3xl focus:outline-none"
@@ -79,7 +80,6 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Dropdown */}
       <div
         className={`md:hidden bg-white shadow-md transition-all overflow-hidden duration-300 ${
           open ? "max-h-64" : "max-h-0"
