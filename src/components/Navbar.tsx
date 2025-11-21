@@ -41,12 +41,12 @@ export default function Navbar() {
             className="w-17 h-17 object-contain drop-shadow-md"
           />
 
-          <h1 className="text-xl font-bold text-green-700 leading-tight tracking-wide">
+          <h1 className="text-2xl font-bold text-green-700 leading-tight tracking-wide">
             URBAN <span className="text-yellow-600">SERVES</span> PACE
           </h1>
         </Link>
 
-        <div className="hidden md:flex items-center gap-8 text-gray-900 font-medium">
+        <div className="hidden md:flex items-center gap-8 text-gray-900 font-medium text-xl">
           <Link to="/" className="hover:text-yellow-600 transition">
             HOME
           </Link>
@@ -61,13 +61,6 @@ export default function Navbar() {
           </Link>
           <Link to="/blog" className="hover:text-yellow-600 transition">
             BLOG
-          </Link>
-
-          <Link
-            to="/login"
-            className="bg-green-400 text-gray-900 font-semibold px-4 py-2 ml-6 rounded-full hover:bg-green-500 transition"
-          >
-            LOGIN
           </Link>
         </div>
 
@@ -113,14 +106,6 @@ export default function Navbar() {
             className="hover:text-yellow-600"
           >
             Blog
-          </Link>
-
-          <Link
-            to="/login"
-            onClick={() => setOpen(false)}
-            className="bg-yellow-400 text-center text-gray-900 font-semibold px-4 py-2 rounded-full hover:bg-yellow-500 transition"
-          >
-            Login
           </Link>
         </ul>
       </div>

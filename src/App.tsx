@@ -12,8 +12,14 @@ import HomeCleaning from "./pages/HomeCleaning";
 
 import NotFound from "./components/NotFound";
 
+import Login from "./pages/Login";
+
 function App() {
   const router = createBrowserRouter([
+    {
+      path: "login",
+      element: <Login />,
+    },
     {
       path: "/",
       element: <RootLayout />,

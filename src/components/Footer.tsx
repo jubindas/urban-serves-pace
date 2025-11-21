@@ -48,7 +48,7 @@ export default function Footer() {
       </div>
 
       <div className="text-center text-gray-500 text-sm mt-8 border-t border-gray-700 pt-4">
-        © {new Date().getFullYear()} Subhyatra. All rights reserved.
+        © {new Date().getFullYear()} Urban Searves Pace. All rights reserved.
       </div>
     </footer>
   );
