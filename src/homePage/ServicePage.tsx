@@ -18,7 +18,9 @@ export default function ServicePage() {
               alt="Cleaning"
               className="w-full h-40 object-cover rounded-lg"
             />
-            <h3 className="text-lg font-bold mt-4">Home Cleaning</h3>
+            <h3 className="text-lg font-bold mt-4">
+              Home Cleaning + pest control
+            </h3>
             <p className="text-gray-600 text-sm mt-2">
               Deep cleaning and housekeeping services.
             </p>
